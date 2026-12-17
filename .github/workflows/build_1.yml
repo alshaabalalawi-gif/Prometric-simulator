@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o prometric_app (1).zip
+        run: unzip -o         run: unzip -o "prometric_app (1).zip"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
